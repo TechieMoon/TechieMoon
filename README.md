@@ -1,19 +1,20 @@
 # 문선웅 | Sunwoong Moon
 
-AI 실험을 실제 서비스 형태로 연결하는 개발자입니다.  
-기계공학에서 소프트웨어로 전향한 뒤 고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과로 편입했고, 편입 후 학과 최우등생 3회와 학장상을 받았습니다.
+AI 기능을 실제로 쓸 수 있는 서비스로 연결하는 **AI Agent / 백엔드** 신입 개발자입니다.  
+기계공학에서 소프트웨어로 전향해 고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과로 편입했고, 편입 후 학과 최우등생 3회와 학장상을 받았습니다.
 
 ## About Me
-- 고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과 졸업 (2025.02)
-- 총평점 **4.26 / 4.5** (환산 97.6 / 100)
-- 관심 분야: **AI application, 웹 서비스, 데스크톱 툴, 사용자 문제를 해결하는 제품형 개발**
-- OPIc **IM2** (valid until 2028.03.20)
+- 고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과 졸업 (2025.02) · 총평점 **4.26 / 4.5**
+- GIST AI학과 석사과정 (2026.03 입학, 현재 휴학)
+- 한화내일아카데미 ICT 수료 (2026.09 ~ 2026.11) · 캡스톤 디자인 우수상 (팀)
+- 관심 분야: **AI Agent, LLM 응용 백엔드, RAG, 데이터 검증**
+- TOEIC **725** · OPIc **IM2**
 
 ## Tech Stack
 - **Languages**: Python, JavaScript, C++, HTML/CSS
-- **AI / ML**: PyTorch, Hugging Face, ResNet18, wav2vec2, LoRA, RAG
-- **Service / App**: Flask, Electron, KakaoTalk chatbot, Windows release packaging
-- **Etc.**: GitHub, Colab, basic deployment workflow
+- **AI / ML**: PyTorch, Hugging Face, ResNet18, wav2vec2, LoRA, RAG, OpenAI API
+- **Backend / App**: Flask, Electron, KakaoTalk chatbot, Windows release packaging
+- **Tools**: Git / GitHub, Colab
 
 ## Featured Projects
 
@@ -47,11 +48,23 @@ PC에서 음성으로 ChatGPT와 대화하고, 필요할 때 현재 화면을 �
 - transfer learning 기반 학습
 - Repo: https://github.com/TechieMoon/the-amazing-digital-circus-character-face-classification-with-deep-learning
 
+## Other Projects
+요구사항·설계·검증 기준은 직접 정하고, 구현은 AI 코딩 도구(Codex, Claude Code)로 진행한 프로젝트입니다.
+
+- **FinSight AI** — OpenDART 공시 기반 재무 분석 Agent. FastAPI · LangGraph · ChromaDB. 재무 수치 12/12 일치, 오프라인 테스트 76개 통과  
+  https://github.com/TechieMoon/finsight-ai
+- **OceanInsight AI** — 해양 관측 데이터(KHOA) 정제·분석 Agent. Pandas · FastAPI · LangGraph. 장비 오류값 판별·결측 처리, 테스트 147개  
+  https://github.com/TechieMoon/oceaninsight-ai
+- **배송대행 어드민 데모** — 엑셀 업로드 검증·동시 수정 방지·상태 이력. Next.js · Supabase · Playwright  
+  https://logistics-admin-demo.vercel.app · https://github.com/TechieMoon/logistics-admin-demo
+
 ## Awards
 - 학장상 (2024학년도 1학기)
-- 학과 최우등생 표창 3회
+- 학과 최우등생 표창 3회 (2023-2, 2024-1, 2024-2)
 - 제26회 학술제 작품경진대회 1위
+- 한화내일아카데미 ICT 캡스톤 디자인 우수상 (팀, 2026.11)
 
 ## Contact
 - Email: startmoon123@gmail.com
-- GitHub: https://github.com/TechieMoon
+- Portfolio: https://techiemoon.github.io/
+- Hugging Face: https://huggingface.co/TechieMoon
